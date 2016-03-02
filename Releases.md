@@ -1,4 +1,4 @@
-# Arduino/Genuino 101 1.0.5 - 2016.03.03
+## Arduino/Genuino 101 1.0.5 - 2016.03.03
 
 **Core / Libraries**
 * Remove custom Adafruit_DotStar library
