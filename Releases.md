@@ -18,17 +18,17 @@
 * Jira-500: pwdStop should be pwmStop, typo error.
 * CurieSoftwareSerial timing issue fixes
 * CurieEEPROM fixes
-* ATLEDGE-491 - rename sketchUploader tool to arduino101load
+* Jira-491 - rename sketchUploader tool to arduino101load
 * Remove custom OneWire and Adafruit_DotStar libraries.
 * CurieSoftwareSerial Improvements
 * find() missing overload in Stream.h
 * Update boards.txt with Arduino/Genuino 101
-* ATLEDGE-487 CurieEEPROM library
+* Jira-487 CurieEEPROM library
 * dtostrf: fix overflow problem
 * Jira-462: Call Available() after calling end() indicated data available.
 * Rename CurieBle to CurieBLE
 * Add new APIs and examples to CurieIMU
-* ATLEDGE-429 CurieSoftwareSerial fixes
+* Jira-429 CurieSoftwareSerial fixes
 
 **Tools**
 * Use Go-based upload script
