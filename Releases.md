@@ -3,32 +3,33 @@
 **Core / Libraries**
 * i2c bus scan workaround
 * Remove custom Adafruit_Motor_Shield_V2 library
+* Fix issues in CurieTimerOne
 * Rename CurieTimer to CurieTimerOne for JIRA-532
+* Jira-501: CurieTimer.resume() did not re-enable interrupt at the controller.
+* Jira-487 CurieEEPROM library
 * CurieEEPROM - ensure 32-bit allignment enhancement
+* CurieEEPROM - eeprom_write example
+* CurieEEPROM  - reimplement put and get to not use STL
+* CurieEEPROM fixes
 * Use Go-based upload script
 * CurieIMU API changes
 * Stop interrupt when switching to 100% duty cycle
 * Jira-507 and 514: 1. Bug corrected in timer ISR where the clearing of…
-* Fix issues in CurieTimerOne
-* CurieEEPROM eeprom_write example
-* CurieEEPROM reimplement put and get to not use STL
 * Green pixel fix for NeoPixel library
-* Jira-501: CurieTimer.resume() did not re-enable interrupt at the controller.
-* CurieSoftwareSerial remove non-working example
-* Jira-500: pwdStop should be pwmStop, typo error.
+* CurieSoftwareSerial Improvements
 * CurieSoftwareSerial timing issue fixes
-* CurieEEPROM fixes
+* CurieSoftwareSerial remove non-working example
+* Jira-429 CurieSoftwareSerial fixes
+* Jira-500: pwdStop should be pwmStop, typo error.
 * Jira-491 - rename sketchUploader tool to arduino101load
 * Remove custom OneWire and Adafruit_DotStar libraries.
-* CurieSoftwareSerial Improvements
 * find() missing overload in Stream.h
 * Update boards.txt with Arduino/Genuino 101
-* Jira-487 CurieEEPROM library
 * dtostrf: fix overflow problem
 * Jira-462: Call Available() after calling end() indicated data available.
 * Rename CurieBle to CurieBLE
 * Add new APIs and examples to CurieIMU
-* Jira-429 CurieSoftwareSerial fixes
+
 
 **Tools**
 * Use Go-based upload script
