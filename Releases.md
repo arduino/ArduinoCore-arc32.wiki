@@ -33,7 +33,9 @@
 **Tools**
 * Use Go-based upload script
 * Updated dfu-util binaries
+* Change upload tool name to arduino101load to avoid conflict with Edison/Galileo
 * Upload error message fixes for IDE
+* Fix more sketchUpload path issues
 
 ### Changelog
 **Core / Libraries<br>**
