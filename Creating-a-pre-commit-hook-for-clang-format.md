@@ -1,6 +1,6 @@
 # 1. Install `clang-format`
 
-The best way to do this is to ask your package manager which versions of `clang-format`. are available.
+The best way to do this is to ask your package manager which versions of `clang-format` are available.
 
 ## Debian/Ubuntu
 
