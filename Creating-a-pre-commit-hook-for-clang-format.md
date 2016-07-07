@@ -35,6 +35,7 @@ Alternatively, do it entirely from a terminal:
 
     cd corelibs-arduino101-fork
     curl https://gist.githubusercontent.com/eriknyquist/d8d3c14406a76bd7d9516a3aaaa3423e/raw > .git/hooks/pre-commit
+    chmod a+x .git/hooks/pre-commit
 
 
 # 3. Add the clang-format style file
