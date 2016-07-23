@@ -1,4 +1,4 @@
-A good commit message should have two basic parts; a subject, and a description (if required). The subject is always on the first line (and no longer than one line), and the description is **always** separated from the subject with a blank line.
+A good commit message should have two basic parts; a subject, and a description (if required). The subject is always on the first line (and only the first line), and the description is **always** separated from the subject with a blank line.
 
     <Subject: brief one-liner describing your changes>
 
