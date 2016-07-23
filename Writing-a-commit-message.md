@@ -6,8 +6,8 @@ A good commit message should have two basic parts; a subject, and a description 
     and put it in the description. However, if you don't think
     you need it, then a one-line commit message is OK>
 
-Some important things to remember:
+Additionally:
 
-* Don't let lines in your commit message run too long; keep them under 80 characters please.
-* Always use imperative mood for commit messages, as if you are commanding the code base to change for you; instead of saying "I added a new feature" and "I fixed the bug", say "Add a new feature" and "Fix the bug".
+* The subject line should be no longer than 72 characters. Lines in the description should be no longer than 80 characters.
+* Always use imperative mood for commit messages, as if you are commanding the code to change its behaviour; instead of saying "I added a new feature" and "I fixed the bug", say "Add a new feature" and "Fix the bug".
 * Make sure your commit message contains an accurate summary of your changes (for example, "Made some improvements" is a bad commit message). If you're finding it difficult to summarise your changes in one commit message, then perhaps you should consider breaking the change up into multiple commits.
