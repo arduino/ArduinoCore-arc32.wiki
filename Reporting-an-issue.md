@@ -1,6 +1,6 @@
 Some simple rules to follow when filing an issue in this repository's issue tracker:
 
-# Show us some code. Reporting a defect is not much good if you can't prove it, and while you're at it, make sure to post a    [Minimal, Complete & Verifiable Example](http://stackoverflow.com/help/mcve). Also, don't forget to include links to any external libraries you are using.
+1. Show us some code. Reporting a defect is not much good if you can't prove it, and while you're at it, make sure to post a    [Minimal, Complete & Verifiable Example](http://stackoverflow.com/help/mcve). Also, don't forget to include links to any external libraries you are using.
 
 2) If your problem involves building an electronic circuit or adding some other external hardware, provide details (purchase links, schematics, photographs, etc).
 Anyone hoping to reproduce your issue will need to know exactly which hardware you are using and how you set it up.
