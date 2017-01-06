@@ -31,11 +31,13 @@ Additionally:
         update README
 
 
+
     commit f5be8a027b42b4e238413f53ae1760eded2b2424
     Author: John Smith <john.smith@madeup.com>
     Date:    Apr 2 23:16:08 1991 +0000
 
         LIBRARY VERSION UPDATE COMMIT
+
 
 
     commit 28c63344f10cd6d16b96535b206b28c63345ef37
@@ -47,6 +49,7 @@ Additionally:
         this change fixes all the problems from issue #334
 
 
+
     commit 53ae8a027b42b4e238413f53ae1760eded2b2424
     Author: John Smith <john.smith@madeup.com>
     Date:    Apr 2 12:11:11 1991 +0000
@@ -55,6 +58,8 @@ Additionally:
 
        -improve ISR performance
        -remove unused value in i2c_controller struct
+
+
 
 **Some examples of good commit messages** (Using the same fictional I2C library):
 
