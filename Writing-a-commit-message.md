@@ -16,16 +16,21 @@ Additionally:
 
     commit a6e149dfea1c8288714c90cbb26fed78022bac3b
     Author: John Smith <john.smith@madeup.com>
-    Date:   Fri Jan 6 01:04:46 1856 +0000
+    Date:   Sun Jan 6 01:04:46 1991 +0000
 
         I2C library fixes
 
         This fixes some of the recent errors that have been happening in the I2C library
 
 
- `update README`
 
- `LIBRARY UPDATE COMMIT`
+    commit 41fdaf8df10cd6d16b96535b206b28c63345ef37
+    Author: Jane Doe <jane.doe@fake.org>
+    Date:   Thu Dec 19 15:28:02 1991 +0000
+
+        update README
+
+  LIBRARY UPDATE COMMIT`
 
  `fix for bug #334`
 
