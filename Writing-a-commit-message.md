@@ -6,11 +6,11 @@ A good commit message should have two basic parts; a subject, and a description 
     and put it in the description. However, if you don't think
     you need it, then a one-line commit message is OK>
 
-Additionally:
+Additional rules:
 
-* The subject line should be no longer than 72 characters. Lines in the description should be no longer than 80 characters.
-* Always use imperative mood for commit messages, as if you are commanding the code to change its behaviour; instead of saying "I added a new feature" and "I fixed the bug", say "Add a new feature" and "Fix the bug".
-* Make sure your commit message contains an accurate summary of your changes (for example, "Made some improvements" is a bad commit message). If you're finding it difficult to summarise your changes in one short commit message, then perhaps you should consider breaking the change up into multiple commits, within reason (i.e. no broken commits-- every commit should compile and be functional).
+1. The subject line should be no longer than 72 characters. Lines in the description should be no longer than 80 characters.
+2. Always use imperative mood for commit messages, as if you are commanding the code to change its behaviour; instead of saying "I added a new feature" and "I fixed the bug", say "Add a new feature" and "Fix the bug".
+3. Make sure your commit message contains an accurate summary of your changes (for example, "Made some improvements" is a bad commit message). If you're finding it difficult to summarise your changes in one short commit message, then perhaps you should consider breaking the change up into multiple commits, within reason (i.e. no broken commits-- every commit should compile and be functional).
 
 ## **Some examples of bad commit messages** (Using a fictional I2C library as an example):
 
@@ -28,6 +28,7 @@ Additionally:
 
 * Subject line is too vague. The subject line needs to contain some specific details about the change, so that anyone looking at the git logs will get an accurate idea of what you change is doing.
 * The description has a line exceeding 80 characters in length. All lines in the description must contain no more than 80 characters.
+* Not using imperative mood. Refer to Rule #2 above-- Don't say "I fixed the bug", say "fix the bug".
 
 ### Bad commit message #2
 
@@ -37,7 +38,11 @@ Additionally:
 
         update README
 
+#### Specific mistakes
 
+* Again, the subject line is too vague. What is being added to the README, and why? we should be able to tell from the commit message.
+
+### Bad commit message #3
 
     commit f5be8a027b42b4e238413f53ae1760eded2b2424
     Author: John Smith <john.smith@madeup.com>
@@ -45,7 +50,12 @@ Additionally:
 
         LIBRARY VERSION UPDATE COMMIT
 
+#### Specific mistakes
 
+* All capitals; no need to shout!
+* Subject line is too vague, needs more detail.
+
+### Bad commit message #4
 
     commit 28c63344f10cd6d16b96535b206b28c63345ef37
     Author: Jane Doe <jane.doe@fake.org>
@@ -55,7 +65,13 @@ Additionally:
 
         this change fixes all the problems from issue #334
 
+#### Specific mistakes
 
+* Subject line is too vague, needs specific details
+* Description is also too vague, not enough details
+* Not using imperative mood ("Fix the problem", not "This fixes the problem")
+
+### Bad commit message #5
 
     commit 53ae8a027b42b4e238413f53ae1760eded2b2424
     Author: John Smith <john.smith@madeup.com>
@@ -66,7 +82,11 @@ Additionally:
        -improve ISR performance (#256)
        -remove unused value in i2c_controller struct (#229)
 
+#### Specific mistakes
 
+* Subject line is too vague, needs more detail
+* Description is too vague, needs more detail
+* Two unrelated changes in one commit. These should be separated into different commits.
 
 **Some examples of good commit messages** (Using the same fictional I2C library):
 
