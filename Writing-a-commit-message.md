@@ -14,7 +14,14 @@ Additionally:
 
 **Some examples of bad commit messages** (Using a fictional I2C library as an example):
 
- `I2C library fixes`
+  commit a6e149dfea1c8288714c90cbb26fed78022bac3b
+  Author: John Smith <john.smith@madeup.com>
+  Date:   Fri Jan 6 01:04:46 1856 +0000
+
+      I2C library fixes
+
+      This fixes some of the recent errors that have been happening in the I2C library
+
 
  `update README`
 
@@ -26,7 +33,7 @@ Additionally:
 
 **Some examples of good commit messages** (Using the same fictional I2C library):
 
- `I2C library: handle null pointer in i2c_getbytes()`
+ `libs/I2C/I2C.c: handle null pointer in i2c_getbytes()`
 
  `Add documentation URLs to I2C library README file`
 
