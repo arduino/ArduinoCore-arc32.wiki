@@ -150,7 +150,6 @@ Let's look at some bad commit messages, and re-write them to be better.
 
 * Subject line is too long. The subject line must me no more than 72 characters
 * Subject line is too vague, needs more detail
-* Description is too vague, needs more detail
 * Two unrelated changes in one commit. These should be separated into different commits.
 
 ####How can we write this message better?
