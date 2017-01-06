@@ -44,9 +44,17 @@ Additionally:
 
         fix for bug #334
 
-        this change 
+        this change fixes all the problems from issue #334
 
- `various fixes for I2C library`
+
+    commit 53ae8a027b42b4e238413f53ae1760eded2b2424
+    Author: John Smith <john.smith@madeup.com>
+    Date:    Apr 2 12:11:11 1991 +0000
+
+       various fixes for I2C library
+
+       -improve ISR performance
+       -remove unused value in i2c_controller struct
 
 **Some examples of good commit messages** (Using the same fictional I2C library):
 
