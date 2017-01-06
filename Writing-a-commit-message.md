@@ -12,7 +12,7 @@ Additionally:
 * Always use imperative mood for commit messages, as if you are commanding the code to change its behaviour; instead of saying "I added a new feature" and "I fixed the bug", say "Add a new feature" and "Fix the bug".
 * Make sure your commit message contains an accurate summary of your changes (for example, "Made some improvements" is a bad commit message). If you're finding it difficult to summarise your changes in one short commit message, then perhaps you should consider breaking the change up into multiple commits, within reason (i.e. no broken commits-- every commit should compile and be functional).
 
-**Some examples of bad commit messages** (Using a fictional I2C library as an example):
+### **Some examples of bad commit messages** (Using a fictional I2C library as an example):
 
     commit a6e149dfea1c8288714c90cbb26fed78022bac3b
     Author: John Smith <john.smith@madeup.com>
@@ -22,7 +22,10 @@ Additionally:
 
         This fixes some of the recent errors that have been happening in the I2C library
 
+#### Specific mistakes
 
+* Subject line is too vague. The subject line needs to contain some specific details about the change, so that
+  anyone looking at the git logs will get an accurate idea of what you change is doing.
 
     commit 41fdaf8df10cd6d16b96535b206b28c63345ef37
     Author: Jane Doe <jane.doe@fake.org>
