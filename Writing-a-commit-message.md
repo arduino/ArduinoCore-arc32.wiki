@@ -14,13 +14,13 @@ Additionally:
 
 **Some examples of bad commit messages** (Using a fictional I2C library as an example):
 
-  commit a6e149dfea1c8288714c90cbb26fed78022bac3b
-  Author: John Smith <john.smith@madeup.com>
-  Date:   Fri Jan 6 01:04:46 1856 +0000
+    commit a6e149dfea1c8288714c90cbb26fed78022bac3b
+    Author: John Smith <john.smith@madeup.com>
+    Date:   Fri Jan 6 01:04:46 1856 +0000
 
-      I2C library fixes
+        I2C library fixes
 
-      This fixes some of the recent errors that have been happening in the I2C library
+        This fixes some of the recent errors that have been happening in the I2C library
 
 
  `update README`
