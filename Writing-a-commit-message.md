@@ -14,6 +14,8 @@ Additional rules:
 
 ## **Some examples of bad commit messages** (Using a fictional I2C library as an example):
 
+Let's look at some bad commit messages, and re-write them to be better.
+
 ### Bad commit message #1
 
     commit a6e149dfea1c8288714c90cbb26fed78022bac3b
@@ -29,6 +31,23 @@ Additional rules:
 * Subject line is too vague. The subject line needs to contain some specific details about the change, so that anyone looking at the git logs will get an accurate idea of what you change is doing.
 * The description has a line exceeding 80 characters in length. All lines in the description must contain no more than 80 characters.
 * Not using imperative mood. Refer to Rule #2 above-- Don't say "I fixed the bug", say "fix the bug".
+
+### How can we write it better?
+
+    commit a6e149dfea1c8288714c90cbb26fed78022bac3b
+    Author: John Smith <john.smith@madeup.com>
+    Date:   Sun Jan 6 01:04:46 1991 +0000
+
+        I2C.c: handle null pointer in i2c_getbytes()
+
+        Check that the provided pointer to i2c_err_callback is non-NULL
+        before attempting to execute it
+
+### Why is it better?
+
+* Subject line has a good summary, including source file name & function name
+* Description provides some extra technical details
+* Imperative mood being used
 
 ### Bad commit message #2
 
