@@ -56,8 +56,8 @@ Additionally:
 
        various fixes for I2C library
 
-       -improve ISR performance
-       -remove unused value in i2c_controller struct
+       -improve ISR performance (#256)
+       -remove unused value in i2c_controller struct (#229)
 
 
 
@@ -78,7 +78,7 @@ Additionally:
     Author: Jane Doe <jane.doe@fake.org>
     Date:   Thu Dec 19 15:28:02 1991 +0000
 
-        lib/docs/README.md: add instructions to build sample code
+        lib/docs/README.md: add instructions to build I2C sample code
 
 
 
@@ -105,17 +105,17 @@ Additionally:
     Author: John Smith <john.smith@madeup.com>
     Date:    Apr 2 12:11:11 1991 +0000
 
-       I2C library: don't call delay in the ISR 
+       lib/I2C/I2C.c: don't call delay in the ISR (#256)
 
        Delays should not be used in interrupt context. Remove all
        delays from the I2C ISR, and re-write the ISR so that delays
-       are not required.
+       are not required (issue #256).
 
     commit 53ae8a027b42b4e238413f53ae1760eded2b2424
     Author: John Smith <john.smith@madeup.com>
     Date:    Apr 2 12:12:11 1991 +0000
 
-       -remove unused value in i2c_controller
+       lib/I2C/I2C.h: remove unused value from i2c_cfg struct (#229)
 
  `Add documentation URLs to I2C library README file`
 
