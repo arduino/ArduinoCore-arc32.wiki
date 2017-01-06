@@ -63,7 +63,59 @@ Additionally:
 
 **Some examples of good commit messages** (Using the same fictional I2C library):
 
- `libs/I2C/I2C.c: handle null pointer in i2c_getbytes()`
+    commit a6e149dfea1c8288714c90cbb26fed78022bac3b
+    Author: John Smith <john.smith@madeup.com>
+    Date:   Sun Jan 6 01:04:46 1991 +0000
+
+        I2C.c: handle null pointer in i2c_getbytes()
+
+        Check that the provided pointer to i2c_err_callback is non-NULL
+        before attempting to execute it
+
+
+
+    commit 41fdaf8df10cd6d16b96535b206b28c63345ef37
+    Author: Jane Doe <jane.doe@fake.org>
+    Date:   Thu Dec 19 15:28:02 1991 +0000
+
+        lib/docs/README.md: add instructions to build sample code
+
+
+
+    commit f5be8a027b42b4e238413f53ae1760eded2b2424
+    Author: John Smith <john.smith@madeup.com>
+    Date:    Apr 2 23:16:08 1991 +0000
+
+        Update version.txt to 8.0.0
+
+
+
+    commit 28c63344f10cd6d16b96535b206b28c63345ef37
+    Author: Jane Doe <jane.doe@fake.org>
+    Date:   Thu Dec 19 09:28:00 1991 +0000
+
+        I2C library: rename constants to avoid conflicts with SPI (#334)
+
+        Both SPI.h and I2C.h define a preprocessor symbol called "CLK_DIV_16".
+        Change I2C.c and I2C.h to use "I2C_CLK_DIV_16".
+
+
+
+    commit 53ae8a027b42b4e238413f53ae1760eded2b2424
+    Author: John Smith <john.smith@madeup.com>
+    Date:    Apr 2 12:11:11 1991 +0000
+
+       I2C library: don't call delay in the ISR 
+
+       Delays should not be used in interrupt context. Remove all
+       delays from the I2C ISR, and re-write the ISR so that delays
+       are not required.
+
+    commit 53ae8a027b42b4e238413f53ae1760eded2b2424
+    Author: John Smith <john.smith@madeup.com>
+    Date:    Apr 2 12:12:11 1991 +0000
+
+       -remove unused value in i2c_controller
 
  `Add documentation URLs to I2C library README file`
 
