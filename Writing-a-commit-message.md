@@ -30,9 +30,21 @@ Additionally:
 
         update README
 
-  LIBRARY UPDATE COMMIT`
 
- `fix for bug #334`
+    commit f5be8a027b42b4e238413f53ae1760eded2b2424
+    Author: John Smith <john.smith@madeup.com>
+    Date:    Apr 2 23:16:08 1991 +0000
+
+        LIBRARY VERSION UPDATE COMMIT
+
+
+    commit 28c63344f10cd6d16b96535b206b28c63345ef37
+    Author: Jane Doe <jane.doe@fake.org>
+    Date:   Thu Dec 19 09:28:00 1991 +0000
+
+        fix for bug #334
+
+        this change 
 
  `various fixes for I2C library`
 
