@@ -26,6 +26,8 @@ Additionally:
 
 * Subject line is too vague. The subject line needs to contain some specific details about the change, so that
   anyone looking at the git logs will get an accurate idea of what you change is doing.
+* The description has a line exceeding 80 characters in length. All lines in the description must contain no
+  more than 80 characters.
 
     commit 41fdaf8df10cd6d16b96535b206b28c63345ef37
     Author: Jane Doe <jane.doe@fake.org>
